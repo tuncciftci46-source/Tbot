@@ -3,7 +3,7 @@ import datetime
 import requests
 import telebot
 
-BOT_TOKEN = os.environ.get("8791813323:AAF-xrGjC50sAErY7PKhs_VU1zHk8m2Us6g")
+BOT_TOKEN = os.environ.get("8328008803:AAFGmttFpapuQrYxQ8jcbhZtNSzob6gy-qU")
 API_KEY = os.environ.get("ae5092f97932ef372a04bacd5b96512a")
 bot = telebot.TeleBot(BOT_TOKEN)
 
